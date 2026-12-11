@@ -30,6 +30,6 @@ jobs:
         steps:
             - name: Echo a string from Windows runner.
               run: Write-Output "This job runs after the previous two jobs have completed."
-            - name: Error step to demonstrate job failure.
+            - name: Error step to demonstrate job failure step.
               run: doesnotexist
             
