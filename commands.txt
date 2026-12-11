@@ -12,3 +12,11 @@
   511  git push
   512  git status
 
+
+  gh run list --workflow firts-workflow.yaml
+  gh workflow enable "First Workflow"
+
+  
+
+
+
