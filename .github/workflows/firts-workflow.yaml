@@ -17,5 +17,19 @@ jobs:
               run: |
                 node -v
                 node --version
-            
+    parallel-jobs-macos:
+        runs-on: macos-latest
+        steps:
+            - name: View SW info
+              run: |
+                system_profiler SPSoftwareDataType
+                sw_vers
+    dependent-jobs:
+        runs-on: windows-latest
+        needs: [run-shell-commands, parallel-jobs-macos]
+        steps:
+            - name: Echo a string from Windows runner.
+              run: Write-Output "This job runs after the previous two jobs have completed."
+            - name: Error step to demonstrate job failure.
+              run: doesnotexist
             
