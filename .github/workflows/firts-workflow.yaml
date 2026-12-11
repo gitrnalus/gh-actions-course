@@ -1,0 +1,17 @@
+name: First Workflow
+on: [push]
+
+jobs:
+    run-shell-commands:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Single line message
+              run: echo "Hello, World!"
+              
+            - name: Echo a message multi-line
+              run: |
+                echo "This is my first GitHub Actions workflow."
+                List files in the repository:
+                ls -la
+            
+            
