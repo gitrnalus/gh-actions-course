@@ -6,4 +6,9 @@
   505  git status
   506  git push -u origin main
 
-  
+  508  git status
+  509  git add commands.txt 
+  510  git commit -m "Added commands.txt"
+  511  git push
+  512  git status
+

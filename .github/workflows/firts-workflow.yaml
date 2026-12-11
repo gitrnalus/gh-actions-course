@@ -7,11 +7,15 @@ jobs:
         steps:
             - name: Single line message
               run: echo "Hello, World!"
-              
+
             - name: Echo a message multi-line
               run: |
-                echo "This is my first GitHub Actions workflow."
-                List files in the repository:
+                echo "This is my first GitHub Actions workflow. List files in the current directory:"
                 ls -la
+
+            - name: Echo Node version
+              run: |
+                node -v
+                node --version
             
             
