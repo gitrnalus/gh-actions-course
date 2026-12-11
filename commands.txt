@@ -1,0 +1,9 @@
+  500  git init
+  501  git branch -m main
+  502  git add -A
+  503  git commit -m "First Workflow"
+  504  git remote add origin git@github.com:gitrnalus/gh-actions-course.git
+  505  git status
+  506  git push -u origin main
+
+  
